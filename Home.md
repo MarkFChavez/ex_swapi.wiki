@@ -28,3 +28,10 @@ You can also search records for a specific resource
 ```elixir
 planets = ExSwapi.Planets.search("planet")
 ```
+
+Or you can scrap those and just use these instead:
+```elixir
+ExSwapi.all("planets")
+ExSwapi.find("species", 1)
+ExSwapi.search("films", "star wars")
+```
