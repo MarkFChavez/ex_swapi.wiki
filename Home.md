@@ -23,3 +23,8 @@ people     = ExSwapi.People.find(4)
 films      = ExSwapi.Films.find(5)
 species    = ExSwapi.Species.find(6)
 ```
+
+You can also search records for a specific resource
+```elixir
+planets = ExSwapi.Planets.search("planet")
+```
