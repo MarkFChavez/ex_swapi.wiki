@@ -13,3 +13,13 @@ people     = ExSwapi.People.all()
 films      = ExSwapi.Films.all()
 species    = ExSwapi.Species.all()
 ```
+
+To find a resource by ID.
+```elixir
+planets    = ExSwapi.Planets.find(1)
+vehicles   = ExSwapi.Vehicles.find(2)
+spaceships = ExSwapi.Spaceships.find(3)
+people     = ExSwapi.People.find(4)
+films      = ExSwapi.Films.find(5)
+species    = ExSwapi.Species.find(6)
+```
