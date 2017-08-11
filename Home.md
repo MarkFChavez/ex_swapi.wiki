@@ -1,37 +1,14 @@
-## Usage Instructions
+## TODO
 
-**ex_swapi** is an Elixir wrapper of [The Star Wars API](http://swapi.co/).
-
-### API
-
-To get all resources.
+1. Method to check actual response results
 ```elixir
-planets    = ExSwapi.Planets.all()
-vehicles   = ExSwapi.Vehicles.all()
-spaceships = ExSwapi.Spaceships.all()
-people     = ExSwapi.People.all()
-films      = ExSwapi.Films.all()
-species    = ExSwapi.Species.all()
+films = ExSwapi.all(:films) # returns a map consisting of metadata w/ the actual results
+actual_films = ExSwapi.actual_results(films)
 ```
 
-To find a resource by ID.
+2. Paginating capability (next and previous)
 ```elixir
-planets    = ExSwapi.Planets.find(1)
-vehicles   = ExSwapi.Vehicles.find(2)
-spaceships = ExSwapi.Spaceships.find(3)
-people     = ExSwapi.People.find(4)
-films      = ExSwapi.Films.find(5)
-species    = ExSwapi.Species.find(6)
-```
-
-You can also search records for a specific resource
-```elixir
-planets = ExSwapi.Planets.search("planet")
-```
-
-Or you can scrap those and just use these instead:
-```elixir
-ExSwapi.all("planets")
-ExSwapi.find("species", 1)
-ExSwapi.search("films", "star wars")
+films = ExSwapi.all(:films)
+next_page = ExSwapi.next(films)
+previous_page = ExSwapi.prev(films)
 ```
