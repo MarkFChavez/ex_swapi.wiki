@@ -1,6 +1,6 @@
 ## Usage Instructions
 
-**ex_swapi** is an elixir wrapper of [The Star Wars API](http://swapi.co/).
+**ex_swapi** is an Elixir wrapper of [The Star Wars API](http://swapi.co/).
 
 ### API
 
