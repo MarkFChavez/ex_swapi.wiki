@@ -6,10 +6,10 @@
 
 To get all resources.
 ```elixir
-planets    = Swapi.Planets.all()
-vehicles   = Swapi.Vehicles.all()
-spaceships = Swapi.Spaceships.all()
-people     = Swapi.People.all()
-films      = Swapi.Films.all()
-species    = Swapi.Species.all()
+planets    = ExSwapi.Planets.all()
+vehicles   = ExSwapi.Vehicles.all()
+spaceships = ExSwapi.Spaceships.all()
+people     = ExSwapi.People.all()
+films      = ExSwapi.Films.all()
+species    = ExSwapi.Species.all()
 ```
